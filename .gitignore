@@ -1,0 +1,42 @@
+# data
+*.csv
+*.parquet
+
+# outputs
+*.png
+*.jpg
+!figures/.gitkeep
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# venv
+venv/
+.venv/
+env/
+path/
+
+# jupyter
+.ipynb_checkpoints/
+
+# os
+.DS_Store
+Thumbs.db
+
+# ide
+.vscode/
+.idea/
+
+# latex artifacts
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
